@@ -1,0 +1,22 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "Daniel Banghart - My Site"
+
+[params]
+displayName = "EN"
+isoCode = "en"
+rtl = false
+dateFormat = "2 January 2006"
+
+[params.author]
+   name = "Daniel Banghart"
+   image = "fabio.png"
+   headline = "Software Engineer, Father, Gamer"
+   bio = "A little bit about you" # appears in author card for each article
+links = [
+  #{ twitter = "https://twitter.com/username" },
+  { github = "https://github.com/daniel-banghart" },
+  { linkedin = "https://www.linkedin.com/in/daniel-banghart" }
+]
